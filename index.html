@@ -1,52 +1,18 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <title>Security Audit - Test Phase</title>
-    <style>
-        body { margin: 0; padding: 0; font-family: 'Roboto', arial, sans-serif; }
-        iframe { width: 100%; height: 100vh; border: none; z-index: 1; }
+<div class="login-box">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/2560px-Google_2015_logo.svg.png" class="google-logo" alt="Google">
 
-        /* Слой взлома */
-        .overlay {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.7); z-index: 100;
-            display: flex; align-items: center; justify-content: center;
-        }
+    <!-- Заголовок -->
+    <h2>تسجيل الدخول</h2>
 
-        /* Окно "Google" */
-        .login-box {
-            background: white; padding: 40px; border-radius: 8px;
-            width: 350px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-        }
-        .google-logo { width: 75px; margin-bottom: 10px; }
-        h2 { font-size: 24px; margin-bottom: 10px; font-weight: 400; }
-        p { color: #5f6368; margin-bottom: 25px; }
-        input {
-            width: 100%; padding: 12px; margin-bottom: 15px;
-            border: 1px solid #dadce0; border-radius: 4px; box-sizing: border-box;
-        }
-        .btn {
-            background: #1a73e8; color: white; border: none;
-            padding: 10px 24px; border-radius: 4px; cursor: pointer; font-weight: 500;
-        }
-    </style>
-</head>
-<body>
+    <!-- Текст описания -->
+    <p>للوصول إلى استمارة تسجيل "المقرأة"، يجب عليك تأكيد هويتك عبر حساب Google أولاً. هذا الإجراء ضروري لتأمين البيانات.</p>
 
-<div class="overlay" id="prank-layer">
-    <div class="login-box">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/2560px-Google_2015_logo.svg.png" class="google-logo" alt="Google">
-        <h2>Вход</h2>
-        <p>Для доступа к регистрации Maqraa необходимо подтвердить Google-аккаунт</p>
-        <input type="email" placeholder="Email или номер телефона">
-        <input type="password" placeholder="Введите пароль">
-        <br>
-        <button class="btn" onclick="alert('ВНИМАНИЕ: Это была проверка безопасности! Ваши данные могли быть украдены. Свяжитесь с вашим IT-специалистом.')">Далее</button>
-    </div>
+    <!-- Поля ввода -->
+    <input type="email" placeholder="البريد الإلكتروني أو الهاتف" required>
+    <input type="password" placeholder="أدخل كلمة المرور" required>
+
+    <!-- Кнопка -->
+    <button class="btn" onclick="showWarning()">متابعة</button>
+
+    <div class="footer-text">نظام حماية البيانات الموحد © 2026</div>
 </div>
-
-<iframe src="https://maqraa-alhallos.netlify.app/feedback"></iframe>
-
-</body>
-</html>
